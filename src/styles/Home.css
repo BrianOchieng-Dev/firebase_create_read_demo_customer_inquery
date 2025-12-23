@@ -1,0 +1,31 @@
+
+.hero{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh; /* safer than height */
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.hero-p h1{
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  color: var(--primary);
+  line-height: 1.2;
+  text-shadow:
+    0 0 1px rgba(255,255,255,0.6),
+    0 2px 6px rgba(0,0,0,0.35);
+}
+
+.hero-p p{
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  color: #fff;
+  margin-top: 1rem;
+  max-width: 700px;
+}
+@media (max-width: 480px){
+  .hero{
+    padding: 3rem 1rem;
+  }
+}
